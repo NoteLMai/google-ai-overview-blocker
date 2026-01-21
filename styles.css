@@ -1,0 +1,11 @@
+/* Google AI Overview Blocker - Content Styles */
+
+/* Hidden AI Overview elements */
+[data-ai-blocker-hidden="true"] {
+  display: none !important;
+}
+
+/* Hidden AI Mode tab */
+[data-ai-blocker-tab-hidden="true"] {
+  display: none !important;
+}
